@@ -1,20 +1,20 @@
 {
-  "name": "rply",
-  "package": "rply",
-  "version": "1.0.0",
-  "title": "مكتبة rply — مكتبة rply للغة APL للغة APL",
-  "description": "مكتبة rply للغة APL. كلمات عربية للغة APL تلف حزمة rply.",
-  "entry": "rply_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "rply"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rply"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rply"
+ "name": "rply",
+ "package": "rply",
+ "version": "1.0.0",
+ "title": "مكتبة rply للغة APL",
+ "description": "مكتبة rply للغة APL. كلمات عربية للغة APL تلف حزمة rply.",
+ "entry": "rply_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "rply"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rply"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rply"
 }
